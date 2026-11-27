@@ -88,6 +88,10 @@ messages and the active pane border in the accent. tmux reads its config
 only when the server starts, so `lib/theme.sh`'s `reload` sources the theme
 file into a running server on every mode or theme switch.
 
+tmux 3.8 made `window-status-current-style` default to `underscore`, which
+underlines the current window tab; `.tmux.conf` resets it to `default` so
+the themes' current-window format is the only styling.
+
 ## Yazi
 
 Only its colours are configured: each theme has `yazi/theme.toml.tmpl`,
